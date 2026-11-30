@@ -1,0 +1,25 @@
+Edge Sniper MLB Run Log — 2026-11-30
+=====================================
+
+STATUS: No output generated
+
+REASON 1 — Off-season
+  Today is 2026-11-30. The MLB regular season ends in late September; the
+  World Series concludes in late October. No games are scheduled in late November.
+
+REASON 2 — API blocked
+  statsapi.mlb.com is outside the allowed network domains for this cloud session.
+  The host failed to resolve with ENOTFOUND. Direct curl also returned HTTP 403
+  from the egress proxy (connect_rejected).
+
+  To restore API access, the session's network policy must be updated to allow
+  statsapi.mlb.com:443. See https://code.claude.com/docs/en/claude-code-on-the-web
+  for how to configure network settings on a cloud environment.
+
+NEXT SCHEDULED RUN
+  The scheduler will fire again on the next configured interval. The analysis
+  will produce output automatically once the MLB season resumes (expected
+  opening day: late March / early April 2027) and the network policy allows
+  statsapi.mlb.com.
+
+Generated: 2026-11-30
