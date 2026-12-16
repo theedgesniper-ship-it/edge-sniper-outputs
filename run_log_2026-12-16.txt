@@ -1,0 +1,26 @@
+Edge Sniper MLB Matchup Run Log
+Date: 2026-12-16
+Time: 2026-12-16T16:06 UTC
+
+STATUS: NO OUTPUT — API BLOCKED + OFF-SEASON
+
+REASON 1 — Network policy blocks statsapi.mlb.com:
+  The session's egress proxy returned HTTP 403 (connect_rejected) for
+  statsapi.mlb.com:443. The MLB Stats API is not on the allowed-hosts list
+  for this cloud session. No schedule, pitcher, or batter data could be fetched.
+
+REASON 2 — MLB off-season:
+  December 16 falls well outside the MLB regular season (April–October) and
+  the postseason (through ~late October/early November). No MLB games are
+  scheduled on this date under a normal calendar.
+
+ACTION REQUIRED:
+  To resolve Reason 1, the session's network policy must be updated to allow
+  outbound HTTPS to statsapi.mlb.com. This is configured in the cloud session
+  settings at https://code.claude.com.
+
+  The scheduled routine should be paused or reconfigured to only fire on
+  dates within the MLB season (roughly April 1 – November 5) to avoid
+  wasted runs during the off-season.
+
+No HTML output file was generated for 2026-12-16.
